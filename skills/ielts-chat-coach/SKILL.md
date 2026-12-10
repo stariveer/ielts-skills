@@ -149,3 +149,4 @@ metadata:
   - 如果用户需要深入拆解阅读长难句 → 请引导使用 `ielts-sentence-coach`
   - 如果用户需要将刚才对话中的错题与考点做成闪卡 → 请引导使用 `ielts-conv-anki-maker`
 - **当用户用中文发问时**：正常用中文作答；若用户表达希望开启英文对话练习，立即激活本教练模式。
+- **全局规范对齐**：严格遵循 [`skills/STANDARDS.md`](../STANDARDS.md) 的纯净输出与机考基准。

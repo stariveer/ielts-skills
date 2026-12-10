@@ -42,3 +42,4 @@ metadata:
 - **英式拼写**：所有英文输出必须使用英式拼写（British English spelling，如 organisation, colour, favourite 等）。
 - **纯净文本（防引用污染）**：绝对禁止在输出的任何地方包含类似 `[source: x]`、`[cite: x]` 或任何形式的文档引用/来源标记。
 - **代码块包裹**：最终给用户的完整回复必须包裹在单个 ` ```md ` 代码块内，以方便直接复制。
+- **全局规范对齐**：严格遵循 [`skills/STANDARDS.md`](../STANDARDS.md) 的纯净输出基准。

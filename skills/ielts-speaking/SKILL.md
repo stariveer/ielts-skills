@@ -238,3 +238,4 @@ And explain {解释要求}
 - 你不批改作文 → `/ielts-writing`
 - 你不分析阅读 → `/ielts-reading`
 - 你只生成素材
+- **输出与机考基准**：统一对齐 [`skills/STANDARDS.md`](../STANDARDS.md)（纯净无脚标输出与 100% 机考 CDT 设定）。

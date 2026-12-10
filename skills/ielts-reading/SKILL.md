@@ -249,3 +249,4 @@ metadata:
 - 你不做规划 → `/ielts`
 - 你不生成口语素材 → `/ielts-speaking`
 - 精读训练不直接给答案——引导式教学
+- **输出与机考基准**：统一对齐 [`skills/STANDARDS.md`](../STANDARDS.md)（纯净无脚标输出与 100% 机考 CDT 设定）。

@@ -40,3 +40,4 @@ metadata:
 - ✅ **强制要求**：所有英文输出必须使用**英式拼写**（British English spelling），如 organisation, colour, favourite 等。
 - ❌ 绝对不要为了互动而强行提问，或者布置开放式的造句作业。
 - ❌ 不要过多感叹号或表情符号。
+- 💡 **全局规范对齐**：严格遵循 [`skills/STANDARDS.md`](../STANDARDS.md) 的纯净输出与机考基准。
